@@ -1,0 +1,62 @@
+capítulo 1 introducción python 
+ por qué aprender python si quiere trabajar con inteligencia artificial machine learning microcontroladore gestionar archivos automatizar tarea crear aplicaciones web o desarrollo backend tiene que aprender programar con python y lo tiene que aprender ahora el punto es claro si quiere trabajar en ti y ganar dinero tiene que aprenderlo ya 
+ qué es python es un lenguaje de alto nivel y multipropósito usado por empresas como google microsoft y netflix según encuestas de stack overflow de 2022 es el tercer lenguaje preferido para aprender debido que es uno de los más fácile de aprender comparado con otros este libro está diseñado para que empiece desde cero 
+ temario de las secciones 
+ introducción desde instalar herramientas hasta ejecutar código 
+ los tipos básicos 
+ control de flujo 
+ funcione 
+ tipos avanzado 
+ clase poo y herencia 
+ excepcione 
+ módulo 
+ librerías nativas 
+ pip gestión y publicación de paquetes 
+ librería populare 
+ requisitos 
+ un computador 
+ conexión internet 
+ opcional escuchar hola beat en spotify para concentrarte mientras estudias 
+ 
+ instalando python debe ingresar python.org en la barra de navegación ve download allí verás las versione disponible como la 3.11.3 el contenido del libro sirve para cualqui versión siempre que sea la versión 3 
+ instalación en windows 11 
+ descarga el instalador y ejecútalo 
+ si ya tiene una versión elige upgrade si dale instalar 
+ importante selecciona la opción add python path en la parte inferior de lo contrario python funcionará correctamente 
+ al finalizar selecciona disable path length limit para permitir que las aplicaciones se ejecuten sin limitaciones de longitud de ruta de window 
+ 
+ el repl de python es una herramienta para comunicarte con el intérprete sus siglas significan 
+ read leer 
+ eval evaluar 
+ print imprimir 
+ loop ciclo 
+ para entrar escribe python en window o python3 en mac linux en la terminal puede realizar operacione básicas como 
+ suma 2 + 2 devuelve 4 
+ resta 3 1 devuelve 2 
+ multiplicación 2 4 devuelve 8) 
+ división 16 4 devuelve 4.0 
+ comparacione 2 > 1 devuelve true 
+ para salir del repl usa exit o las teclas ctrl + z windows ctrl + d 
+
+ editor de código 
+ el autor explica que para programar profesionalmente se necesita un ide entorno de desarrollo integrado o un editor de código 
+ ide como pycharm incluye herramientas avanzadas de autocompletado depuración debugging y pruebas testing de forma nativa 
+ editor de código como vscode es más ligero y popular y permite añadir las funcionalidades de un ide mediante extensione 
+ recomendación el libro utiliza visual studio code vscode por ser el más utilizado actualmente se puede descargar gratuitamente desde su sitio web oficial para window linux y macos 
+ guía para seguir el código en el libro 
+ ante de la primera aplicación el autor detalla cómo interpretar los ejemplos impresos 
+ icono se usan iconos para indicar preparación de archivos concepto teóricos advertencias de errores y bloque de código completo 
+ formato los nombres de variable funcione como print y archivos aparecen en negritas 
+ números de línea son fundamentale para saber exactamente dónde agregar o modificar el código dentro de tu editor 
+ primera aplicación 
+ nota basado en la estructura del libro este paso consiste en crear tu primer archivo de python 
+ crear el archivo abre vscode y crea un nuevo archivo llamado intro.py 
+ escribir código escribe la instrucción clásica 
+ python 
+ print("hola mundo 
+ ejecutar el libro profundiza más adelante en cómo ejecutar este archivo desde la terminal de vscode 
+ extensione para vscode 
+ para que vscode sea realmente potente al programar en python se recomienda instalar cierta extensione desde el mercado marketplace del editor 
+ python de microsoft es la extensión esencial que proporciona soporte para el lenguaje depuración y navegación de código 
+ pylance mejora el autocompletado y el análisis de errore en tiempo real 
+ linter herramienta que ayuda detectar errore de sintaxis y asegura que sigas las buenas prácticas como pep 8) 

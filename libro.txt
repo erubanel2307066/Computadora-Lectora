@@ -1,0 +1,62 @@
+Capítulo 1: Introducción a Python
+¿Por qué aprender Python? Si quieres trabajar con inteligencia artificial, machine learning, microcontroladores, gestionar archivos, automatizar tareas, crear aplicaciones web o desarrollo backend, tienes que aprender a programar con Python ¡y lo tienes que aprender ahora! El punto es claro: si quieres trabajar en TI y ganar dinero, tienes que aprenderlo ya. 
+¿Qué es Python? Es un lenguaje de alto nivel y multipropósito usado por empresas como Google, Microsoft y Netflix. Según encuestas de Stack Overflow de 2022, es el tercer lenguaje preferido para aprender debido a que es uno de los más fáciles de aprender comparado con otros. Este libro está diseñado para que empieces desde cero. 
+Temario de las secciones: 
+Introducción: Desde instalar herramientas hasta ejecutar código. 
+Los tipos básicos. 
+Control de flujo. 
+Funciones. 
+Tipos avanzados. 
+Clases (POO y herencia). 
+Excepciones. 
+Módulos. 
+Librerías nativas. 
+PIP: Gestión y publicación de paquetes. 
+Librerías populares. 
+Requisitos: 
+Un computador. 
+Conexión a Internet. 
+(Opcional) Escuchar "Hola beats" en Spotify para concentrarte mientras estudias. 
+________________________________________
+Instalando Python Debes ingresar a python.org. En la barra de navegación, ve a Downloads. Allí verás las versiones disponibles (como la 3.11.3). El contenido del libro sirve para cualquier versión siempre que sea la versión 3. 
+Instalación en Windows 11: 
+Descarga el instalador y ejecútalo. 
+Si ya tienes una versión, elige "Upgrade Now"; si no, dale a instalar. 
+Importante: Selecciona la opción "Add Python to PATH" en la parte inferior; de lo contrario, Python no funcionará correctamente. 
+Al finalizar, selecciona "Disable path length limit" para permitir que las aplicaciones se ejecuten sin limitaciones de longitud de ruta de Windows. 
+________________________________________
+El REPL de Python Es una herramienta para comunicarte con el intérprete. Sus siglas significan: 
+Read (Leer). 
+Eval (Evaluar). 
+Print (Imprimir). 
+Loop (Ciclo). 
+Para entrar, escribe python (en Windows) o python3 (en Mac/Linux) en la terminal. Puedes realizar operaciones básicas como: 
+Suma: 2 + 2 (devuelve 4). 
+Resta: 3 - 1 (devuelve 2). 
+Multiplicación: 2 * 4 (devuelve 8). 
+División: 16 / 4 (devuelve 4.0). 
+Comparaciones: 2 > 1 (devuelve True). 
+Para salir del REPL, usa exit() o las teclas Ctrl + Z (Windows) / Ctrl + D 
+
+Editor de Código
+El autor explica que para programar profesionalmente se necesita un IDE (Entorno de Desarrollo Integrado) o un Editor de Código. 
+IDE (como PyCharm): Incluye herramientas avanzadas de autocompletado, depuración (debugging) y pruebas (testing) de forma nativa. 
+Editor de Código (como VSCode): Es más ligero y popular, y permite añadir las funcionalidades de un IDE mediante extensiones. 
+Recomendación: El libro utiliza Visual Studio Code (VSCode) por ser el más utilizado actualmente. Se puede descargar gratuitamente desde su sitio web oficial para Windows, Linux y MacOS. 
+Guía para seguir el código en el libro
+Antes de la primera aplicación, el autor detalla cómo interpretar los ejemplos impresos: 
+Iconos: Se usan iconos para indicar preparación de archivos, conceptos teóricos, advertencias de errores y bloques de código completo. 
+Formato: Los nombres de variables, funciones (como print) y archivos aparecen en negritas. 
+Números de línea: Son fundamentales para saber exactamente dónde agregar o modificar el código dentro de tu editor. 
+Primera Aplicación
+(Nota: Basado en la estructura del libro, este paso consiste en crear tu primer archivo de Python).
+Crear el archivo: Abre VSCode y crea un nuevo archivo llamado intro.py. 
+Escribir código: Escribe la instrucción clásica:
+Python
+print("Hola Mundo!")
+Ejecutar: El libro profundiza más adelante en cómo ejecutar este archivo desde la terminal de VSCode. 
+Extensiones para VSCode
+Para que VSCode sea realmente potente al programar en Python, se recomienda instalar ciertas extensiones desde el mercado (Marketplace) del editor: 
+Python (de Microsoft): Es la extensión esencial que proporciona soporte para el lenguaje, depuración y navegación de código. 
+Pylance: Mejora el autocompletado y el análisis de errores en tiempo real. 
+Linter: Herramienta que ayuda a detectar errores de sintaxis y asegura que sigas las buenas prácticas (como PEP 8). 
